@@ -1,0 +1,26 @@
+[
+    {
+        "product_id": "001",
+        "name": "Rice",
+        "price": 1600.0,
+        "quantity": 1000
+    },
+    {
+        "product_id": "002",
+        "name": "Pen Box",
+        "price": 100.0,
+        "quantity": 10
+    },
+    {
+        "product_id": "003",
+        "name": "Bottles",
+        "price": 159.0,
+        "quantity": 2500
+    },
+    {
+        "product_id": "004",
+        "name": "bags",
+        "price": 2000.0,
+        "quantity": 700
+    }
+]
