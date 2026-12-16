@@ -1,16 +1,11 @@
 from inventory.operations import InventoryManager
 
-manager = InventoryManager()
-
 
 def main():
+    manager = InventoryManager()
 
     while True:
-
-        print("\n================================")
-        print("   INVENTORY MANAGEMENT SYSTEM")
-        print("================================")
-
+        print("\n===== INVENTORY MANAGEMENT SYSTEM =====")
         print("1. Add Product")
         print("2. View Products")
         print("3. Search Product")
@@ -21,38 +16,36 @@ def main():
         print("8. Exit")
 
         try:
-            choice = int(input("\nEnter your choice: "))
+            choice = int(input("Enter your choice: "))
 
             if choice == 1:
                 manager.add_product()
-
             elif choice == 2:
                 manager.view_products()
-
             elif choice == 3:
                 manager.search_product()
-
             elif choice == 4:
                 manager.update_product()
-
             elif choice == 5:
                 manager.delete_product()
-
             elif choice == 6:
                 manager.manage_stock()
-
             elif choice == 7:
                 manager.generate_report()
-
             elif choice == 8:
                 print("Thank you for using Inventory Management System!")
                 break
-
             else:
                 print("Invalid choice! Try again.")
 
         except ValueError:
             print("Please enter a valid number.")
+        except EOFError:
+            print("\nExiting Inventory Management System.")
+            break
+        except KeyboardInterrupt:
+            print("\nExiting Inventory Management System.")
+            break
 
 
 if __name__ == "__main__":
